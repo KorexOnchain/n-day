@@ -1,0 +1,29 @@
+# secrets — never commit
+.env
+.env.*
+!.env.example
+
+# runtime cache (18MB+ dataset dumps, unpacked plugin zips)
+.cache/
+
+# generated API dumps and scored outputs — all reproducible from scripts/
+leads_*.json
+attention.json
+triaged.json
+leads.csv
+table.md
+research_log.csv
+triaged_new.json
+leads_new.csv
+table_new.md
+*.unparseable-*
+
+# step artifacts
+variants/
+recon/
+state/
+handoff/
+
+# python
+__pycache__/
+*.py[cod]
